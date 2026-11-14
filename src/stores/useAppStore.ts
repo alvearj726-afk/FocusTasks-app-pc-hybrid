@@ -164,13 +164,28 @@ export const useAppStore = create<AppState>()(
               : t;
           });
 
+          // Conservar el cuaderno y apunte que el usuario tenía abiertos para que una rotación o recarga no lo saque de su hoja
+          const currentActiveNotebookId = get().activeNotebookId;
+          const currentActiveNoteId = get().activeNoteId;
+          const validNotebookId =
+            currentActiveNotebookId && fetchedNotebooks.some((nb) => nb.id === currentActiveNotebookId)
+              ? currentActiveNotebookId
+              : fetchedNotebooks.length > 0
+                ? fetchedNotebooks[0].id
+                : null;
+          const validNoteId =
+            currentActiveNoteId && fetchedNotes.some((n) => n.id === currentActiveNoteId)
+              ? currentActiveNoteId
+              : fetchedNotes.find((n) => n.notebookId === validNotebookId)?.id ??
+                (fetchedNotes.length > 0 ? fetchedNotes[0].id : null);
+
           set({
             subjects: fetchedSubjects,
             tasks: mergedTasks,
             notebooks: fetchedNotebooks,
             notes: fetchedNotes,
-            activeNotebookId: fetchedNotebooks.length > 0 ? fetchedNotebooks[0].id : null,
-            activeNoteId: fetchedNotes.length > 0 ? fetchedNotes[0].id : null,
+            activeNotebookId: validNotebookId,
+            activeNoteId: validNoteId,
           });
 
           // Si estamos en Android, asegurar que las alarmas futuras que aún no estén en Android queden programadas sin cancelar las ya activas

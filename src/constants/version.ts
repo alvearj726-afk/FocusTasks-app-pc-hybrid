@@ -9,4 +9,5 @@
 // V.2.0.16 -> Sistema inteligente de prioridades: ordenamiento automático (Urgente > Alta > Media > Baja) y resaltado visual en Agenda y Tablero
 // V.2.0.17 -> Rediseño completo de Cuadernos y Apuntes: portadas con espiral, edición de cuadernos (nombre, color y materia), hojas con vista previa y renombrado rápido
 // V.2.0.18 -> Rediseño de Asignaturas (Materias): edición completa, barra de avance de entregas, confirmación al eliminar y acceso directo al Tablero
-export const APP_VERSION = 'V.2.0.18';
+// V.2.0.19 -> Fix cámara/orientación en Android: persistencia del apunte y cuaderno activo al rotar pantalla o tomar foto
+export const APP_VERSION = 'V.2.0.19';

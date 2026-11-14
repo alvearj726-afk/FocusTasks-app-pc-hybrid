@@ -85,7 +85,10 @@ export const NotebookView: React.FC = () => {
   const [editingNoteTitle, setEditingNoteTitle] = useState('');
 
   // Navegación de pantallas en mobile: 'notebooks' | 'notes' | 'editor'
-  const [mobileScreen, setMobileScreen] = useState<MobileScreen>('notebooks');
+  // Si ya hay un apunte activo en memoria (por ejemplo al volver de la cámara o al recargar), abrir directo el editor
+  const [mobileScreen, setMobileScreen] = useState<MobileScreen>(() => {
+    return activeNoteId ? 'editor' : activeNotebookId ? 'notes' : 'notebooks';
+  });
 
   const currentNotebook = notebooks.find((nb) => nb.id === activeNotebookId) || notebooks[0];
   const currentNotes = notes.filter((n) => n.notebookId === (currentNotebook?.id || ''));
