@@ -309,7 +309,7 @@ export const AuthModal: React.FC = () => {
                     type="email"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    placeholder="usuario@unipaz.edu.co"
+                    placeholder="usuario@ejemplo.com"
                     className="w-full pl-10 pr-3.5 py-2.5 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white outline-none focus:ring-2 focus:ring-focus-teal/30 focus:border-focus-teal"
                   />
                 </div>

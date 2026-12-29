@@ -41,7 +41,7 @@ npm run cap:open
 
 ## 3. Preparación de Capacidades Nativas para Android
 
-El archivo [capacitor.config.json](file:///c:/Users/alvea/OneDrive/Escritorio/FocusTaks/capacitor.config.json) ya está configurado con el identificador del paquete:
+El archivo [capacitor.config.json](../capacitor.config.json) ya está configurado con el identificador del paquete:
 - **Package ID:** `com.focustasks.app`
 - **Nombre:** FocusTasks
 - **Directorio Web:** `dist`
@@ -60,10 +60,10 @@ Las notificaciones locales requieren que el plugin esté incluido en la APK: des
 
 | Módulo | Componente | Descripción |
 |---|---|---|
-| **Kanban** | [KanbanBoard.tsx](file:///c:/Users/alvea/OneDrive/Escritorio/FocusTaks/src/features/tasks/KanbanBoard.tsx) | Tablero interactivo con filtro por asignaturas y confetti al completar. |
-| **Cuadernos** | [NotebookView.tsx](file:///c:/Users/alvea/OneDrive/Escritorio/FocusTaks/src/features/notebook/NotebookView.tsx) | Organizador de cuadernos y apuntes. |
-| **Editor** | [NotebookEditor.tsx](file:///c:/Users/alvea/OneDrive/Escritorio/FocusTaks/src/components/notebook/NotebookEditor.tsx) | Resaltado con paleta de colores, formato y exportación a `.md` / PDF. |
-| **Enfoque** | [PomodoroTimer.tsx](file:///c:/Users/alvea/OneDrive/Escritorio/FocusTaks/src/features/focus/PomodoroTimer.tsx) | Temporizador 25m/5m/15m con vinculación a tareas académicas. |
-| **Asignaturas** | [SubjectManager.tsx](file:///c:/Users/alvea/OneDrive/Escritorio/FocusTaks/src/features/subjects/SubjectManager.tsx) | Gestión de materias, docentes y asignación de colores. |
-| **Modal Tareas** | [TaskModal.tsx](file:///c:/Users/alvea/OneDrive/Escritorio/FocusTaks/src/features/tasks/TaskModal.tsx) | Creación de tareas con selector de anticipación personalizable. |
-| **Layout Híbrido** | [AppLayout.tsx](file:///c:/Users/alvea/OneDrive/Escritorio/FocusTaks/src/components/layout/AppLayout.tsx) | Sidebar para PC + Barra inferior para Android. |
+| **Kanban** | [KanbanBoard.tsx](../src/features/tasks/KanbanBoard.tsx) | Tablero interactivo con filtro por asignaturas y confetti al completar. |
+| **Cuadernos** | [NotebookView.tsx](../src/features/notebook/NotebookView.tsx) | Organizador de cuadernos y apuntes. |
+| **Editor** | [NotebookEditor.tsx](../src/components/notebook/NotebookEditor.tsx) | Resaltado con paleta de colores, formato y exportación a `.md` / PDF. |
+| **Enfoque** | [PomodoroTimer.tsx](../src/features/focus/PomodoroTimer.tsx) | Temporizador 25m/5m/15m con vinculación a tareas académicas. |
+| **Asignaturas** | [SubjectManager.tsx](../src/features/subjects/SubjectManager.tsx) | Gestión de materias, docentes y asignación de colores. |
+| **Modal Tareas** | [TaskModal.tsx](../src/features/tasks/TaskModal.tsx) | Creación de tareas con selector de anticipación personalizable. |
+| **Layout Híbrido** | [AppLayout.tsx](../src/components/layout/AppLayout.tsx) | Sidebar para PC + Barra inferior para Android. |
