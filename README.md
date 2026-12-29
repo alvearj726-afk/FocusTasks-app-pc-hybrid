@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎯 FocusTasks (V.2.0.18)
+# 🎯 FocusTasks (V.2.0.19)
 ### Plataforma de Gestión Académica Híbrida (Web & Android) con Arquitectura Segura y DevSecOps
 
 [![React](https://img.shields.io/badge/React-18.3-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
@@ -207,11 +207,7 @@ flowchart LR
 
 ## 👤 Autor
 
-**Jorge Alvear**  
-- Tecnólogo en Análisis y Desarrollo de Software  
-- Estudiante de Ingeniería en Informática  
-- GitHub: [@alvearj726-afk](https://github.com/alvearj726-afk)  
-- Correo: [alvearj726@gmail.com](mailto:alvearj726@gmail.com)
+- GitHub: [@alvearj726-afk](https://github.com/alvearj726-afk)
 
 ---
 
